@@ -1,0 +1,130 @@
+[
+  {
+    "no": 1,
+    "title": "Google Meet",
+    "category": "Class",
+    "deadline": "2026-10-04",
+    "url": "https://meet.google.com/isn-jxjd-gxz",
+    "link_text": "https://meet.google.com/isn-jxjd-gxz"
+  },
+  {
+    "no": 2,
+    "title": "Graphic Intro",
+    "category": "Canva",
+    "deadline": "2026-10-11",
+    "url": "https://canva.link/76d2fyjhbousuqv",
+    "link_text": "https://canva.link/76d2fyjhbousuqv"
+  },
+  {
+    "no": 3,
+    "title": "Illustrator Tools",
+    "category": "Canva",
+    "deadline": "2026-10-11",
+    "url": "https://canva.link/96xudenlf98nwii",
+    "link_text": "https://canva.link/96xudenlf98nwii"
+  },
+  {
+    "no": 4,
+    "title": "Illustrator Shortcuts",
+    "category": "Google Drive",
+    "deadline": "2026-10-11",
+    "url": "https://drive.google.com/file/d/11aiXaed5_Y5vCI2AIGhHIQZWgn3wx28v/view?usp=drive_link",
+    "link_text": "https://drive.google.com/file/d/11aiXaed5_Y5vCI2AIGhHIQZWgn3wx28v/view?usp=drive_link"
+  },
+  {
+    "no": 5,
+    "title": "Pen tool Practice",
+    "category": "Google Drive",
+    "deadline": "2026-10-15",
+    "url": "https://drive.google.com/drive/folders/1CyRf7gdXYlpPj8FPa7IqzVN6bI_e9K12?usp=sharing",
+    "link_text": "https://drive.google.com/drive/folders/1CyRf7gdXYlpPj8FPa7IqzVN6bI_e9K12?usp=sharing"
+  },
+  {
+    "no": 6,
+    "title": "Pen tool Practice",
+    "category": "Google Drive",
+    "deadline": "2026-10-15",
+    "url": "https://drive.google.com/drive/folders/1XrSaCJXT4B6One0JWhboz09HK5F28TdT?usp=sharing",
+    "link_text": "https://drive.google.com/drive/folders/1XrSaCJXT4B6One0JWhboz09HK5F28TdT?usp=sharing"
+  },
+  {
+    "no": 7,
+    "title": "Color Theory",
+    "category": "Canva",
+    "deadline": "2026-10-24",
+    "url": "https://canva.link/kkimnyt6kyyrm1q",
+    "link_text": "https://canva.link/kkimnyt6kyyrm1q"
+  },
+  {
+    "no": 8,
+    "title": "Logo",
+    "category": "Canva",
+    "deadline": "2026-10-24",
+    "url": "https://canva.link/gbjlitrcurjfuhp",
+    "link_text": "https://canva.link/gbjlitrcurjfuhp"
+  },
+  {
+    "no": 9,
+    "title": "Golden Ratio",
+    "category": "Canva",
+    "deadline": "2026-10-24",
+    "url": "https://canva.link/gv1vvuja2f646nk",
+    "link_text": "https://canva.link/gv1vvuja2f646nk"
+  },
+  {
+    "no": 10,
+    "title": "Logo Practice",
+    "category": "Resource",
+    "deadline": "2026-10-24",
+    "url": "",
+    "link_text": "Logo Practice"
+  },
+  {
+    "no": 11,
+    "title": "Social/print Media Sizes",
+    "category": "Resource",
+    "deadline": "2026-11-09",
+    "url": "",
+    "link_text": "Social/print Media Sizes"
+  },
+  {
+    "no": 12,
+    "title": "Label Dieline",
+    "category": "Design Tool",
+    "deadline": "2026-11-23",
+    "url": "https://www.pacdora.com/",
+    "link_text": "https://www.pacdora.com/"
+  },
+  {
+    "no": 13,
+    "title": "SVG extractor",
+    "category": "Google Drive",
+    "deadline": "2026-11-23",
+    "url": "https://drive.google.com/file/d/109x_A0PRAcrAhA9KIDbVGilOajYF-EA6/view?usp=sharing",
+    "link_text": "https://drive.google.com/file/d/109x_A0PRAcrAhA9KIDbVGilOajYF-EA6/view?usp=sharing"
+  },
+  {
+    "no": 14,
+    "title": "Medicine box dieline",
+    "category": "Design Tool",
+    "deadline": "2026-11-23",
+    "url": "https://www.pacdora.com/dielines-detail/tuck-end-software-box-dieline-10001004",
+    "link_text": "https://www.pacdora.com/dielines-detail/tuck-end-software-box-dieline-10001004"
+  },
+  {
+    "no": 15,
+    "title": "Skrill Account create video",
+    "category": "YouTube",
+    "deadline": "2026-11-26",
+    "url": "https://youtu.be/9KRiyVesI9U?si=E3E8-UiHo5thbPiA",
+    "link_text": "https://youtu.be/9KRiyVesI9U?si=E3E8-UiHo5thbPiA"
+  },
+  {
+    "no": 16,
+    "title": "Client details for logo and stationary design",
+    "category": "Client Info",
+    "deadline": "2026-11-28",
+    "url": "https://sharetext.io/iaoedozv",
+    "link_text": "https://sharetext.io/iaoedozv"
+  }
+]

@@ -43,7 +43,7 @@
         <table><thead><tr><th style="width:7%">No.</th><th style="width:42%">Resource</th><th>Category</th><th>Deadline</th><th>Link</th></tr></thead><tbody id="resourceRows"></tbody></table>
         <div class="empty" id="emptyState">No matching resources. Try another search.</div>
       </div>
-      <div class="footer"><span>Resource Hub · Shared workspace</span><span>To update this list, edit the <b>resources</b> array in <a href="https://github.com/">your project’s index.html</a>.</span></div>
+      <div class="footer"><span>Resource Hub · Shared workspace</span><span>Data imported from your Links Lab A spreadsheet · 16 records</span></div>
     </section>
   </main>
 </div>
@@ -51,17 +51,103 @@
   // EDIT YOUR RESOURCES HERE. Replace example URLs with your real shareable links.
   // Each item needs: title, category, deadline (YYYY-MM-DD or "—"), url.
   const resources = [
-    { title: "Google Meet Session", category: "Class", deadline: "2026-10-04", url: "https://meet.google.com/" },
-    { title: "Graphic Design Intro", category: "Canva", deadline: "2026-10-11", url: "https://www.canva.com/" },
-    { title: "Illustrator Tools", category: "Learning", deadline: "2026-10-11", url: "https://drive.google.com/" },
-    { title: "Illustrator Shortcuts", category: "Learning", deadline: "2026-10-11", url: "https://drive.google.com/" },
-    { title: "Pen Tool Practice", category: "Practice", deadline: "2026-10-15", url: "https://drive.google.com/" },
-    { title: "Color Theory", category: "Canva", deadline: "2026-10-24", url: "https://www.canva.com/" },
-    { title: "Logo Practice", category: "Practice", deadline: "2026-10-24", url: "https://www.canva.com/" },
-    { title: "Social / Print Media Sizes", category: "Reference", deadline: "2026-11-09", url: "https://www.canva.com/" },
-    { title: "Label Die Line", category: "Design Tool", deadline: "2026-11-23", url: "https://www.pacdora.com/" },
-    { title: "SVG Extractor", category: "Design Tool", deadline: "2026-11-23", url: "https://www.pacdora.com/" }
-  ];
+    {
+        "title": "Google Meet",
+        "category": "Class",
+        "deadline": "2026-10-04",
+        "url": "https://meet.google.com/isn-jxjd-gxz"
+    },
+    {
+        "title": "Graphic Intro",
+        "category": "Canva",
+        "deadline": "2026-10-11",
+        "url": "https://canva.link/76d2fyjhbousuqv"
+    },
+    {
+        "title": "Illustrator Tools",
+        "category": "Canva",
+        "deadline": "2026-10-11",
+        "url": "https://canva.link/96xudenlf98nwii"
+    },
+    {
+        "title": "Illustrator Shortcuts",
+        "category": "Google Drive",
+        "deadline": "2026-10-11",
+        "url": "https://drive.google.com/file/d/11aiXaed5_Y5vCI2AIGhHIQZWgn3wx28v/view?usp=drive_link"
+    },
+    {
+        "title": "Pen tool Practice",
+        "category": "Google Drive",
+        "deadline": "2026-10-15",
+        "url": "https://drive.google.com/drive/folders/1CyRf7gdXYlpPj8FPa7IqzVN6bI_e9K12?usp=sharing"
+    },
+    {
+        "title": "Pen tool Practice",
+        "category": "Google Drive",
+        "deadline": "2026-10-15",
+        "url": "https://drive.google.com/drive/folders/1XrSaCJXT4B6One0JWhboz09HK5F28TdT?usp=sharing"
+    },
+    {
+        "title": "Color Theory",
+        "category": "Canva",
+        "deadline": "2026-10-24",
+        "url": "https://canva.link/kkimnyt6kyyrm1q"
+    },
+    {
+        "title": "Logo",
+        "category": "Canva",
+        "deadline": "2026-10-24",
+        "url": "https://canva.link/gbjlitrcurjfuhp"
+    },
+    {
+        "title": "Golden Ratio",
+        "category": "Canva",
+        "deadline": "2026-10-24",
+        "url": "https://canva.link/gv1vvuja2f646nk"
+    },
+    {
+        "title": "Logo Practice",
+        "category": "Resource",
+        "deadline": "2026-10-24",
+        "url": ""
+    },
+    {
+        "title": "Social/print Media Sizes",
+        "category": "Resource",
+        "deadline": "2026-11-09",
+        "url": ""
+    },
+    {
+        "title": "Label Dieline",
+        "category": "Design Tool",
+        "deadline": "2026-11-23",
+        "url": "https://www.pacdora.com/"
+    },
+    {
+        "title": "SVG extractor",
+        "category": "Google Drive",
+        "deadline": "2026-11-23",
+        "url": "https://drive.google.com/file/d/109x_A0PRAcrAhA9KIDbVGilOajYF-EA6/view?usp=sharing"
+    },
+    {
+        "title": "Medicine box dieline",
+        "category": "Design Tool",
+        "deadline": "2026-11-23",
+        "url": "https://www.pacdora.com/dielines-detail/tuck-end-software-box-dieline-10001004"
+    },
+    {
+        "title": "Skrill Account create video",
+        "category": "YouTube",
+        "deadline": "2026-11-26",
+        "url": "https://youtu.be/9KRiyVesI9U?si=E3E8-UiHo5thbPiA"
+    },
+    {
+        "title": "Client details for logo and stationary design",
+        "category": "Client Info",
+        "deadline": "2026-11-28",
+        "url": "https://sharetext.io/iaoedozv"
+    }
+];
 
   const rows = document.getElementById('resourceRows');
   const search = document.getElementById('search');
@@ -85,7 +171,10 @@
       const title=document.createElement('td'); const wrap=document.createElement('div'); wrap.className='resource'; const ico=document.createElement('div'); ico.className='file-icon'; ico.textContent=(r.category||'R').slice(0,1).toUpperCase(); const info=document.createElement('div'); const name=document.createElement('div'); name.className='resource-name'; name.textContent=r.title; const sub=document.createElement('div'); sub.className='resource-sub'; sub.textContent='Shared resource'; info.append(name,sub); wrap.append(ico,info); title.appendChild(wrap); tr.appendChild(title);
       const cat=document.createElement('td'); const badge=document.createElement('span'); badge.className='category'; badge.textContent=r.category; cat.appendChild(badge); tr.appendChild(cat);
       const date=document.createElement('td'); date.className='deadline'; date.textContent=vals[3]; tr.appendChild(date);
-      const link=document.createElement('td'); const a=document.createElement('a'); a.className='open-link'; a.href=safeUrl(r.url); a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Open resource ↗'; link.appendChild(a); tr.appendChild(link); rows.appendChild(tr);
+      const link=document.createElement('td');
+      if(r.url){ const a=document.createElement('a'); a.className='open-link'; a.href=safeUrl(r.url); a.target='_blank'; a.rel='noopener noreferrer'; a.textContent='Open resource ↗'; link.appendChild(a); }
+      else { const missing=document.createElement('span'); missing.className='resource-sub'; missing.textContent='No link in source sheet'; link.appendChild(missing); }
+      tr.appendChild(link); rows.appendChild(tr);
     });
   }
   search.addEventListener('input',render); filter.addEventListener('change',render); render();
